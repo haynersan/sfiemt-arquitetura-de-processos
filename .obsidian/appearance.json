@@ -3,7 +3,8 @@
   "cssTheme": "Dracula Gemini",
   "theme": "obsidian",
   "enabledCssSnippets": [
-    "pdf-full"
+    "pdf-full",
+    "sfiemt-paineis"
   ],
   "showRibbon": true
 }
