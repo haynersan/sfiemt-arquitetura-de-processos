@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"ac758b62fc791321","type":"text","text":"Cadastrar o imóvel pelo site","x":-680,"y":-280,"width":160,"height":140,"color":"2"},
+		{"id":"75f6b22e3ec6af96","type":"text","text":"Contatar o proprietário para obter mais informações","x":-472,"y":-280,"width":150,"height":140,"color":"2"},
+		{"id":"91b30780dd3a2c0b","type":"text","text":"Fornecer características do imóvel","x":-274,"y":-280,"width":156,"height":140,"color":"3"},
+		{"id":"f97be1a21910e32e","type":"text","text":"Preencher ficha de caracterização do imóvel","x":-70,"y":-280,"width":151,"height":140,"color":"3"},
+		{"id":"68d2c8ab9a626277","type":"text","text":"Cadastrar imóvel avaliado","x":545,"y":-280,"width":120,"height":140,"color":"4"},
+		{"id":"9b4df55442ef18aa","type":"text","text":"Avaliar o imóvel caracterizado\n","x":129,"y":-280,"width":160,"height":140,"color":"3"},
+		{"id":"6c378cbf5c35928f","type":"text","text":"Confirmar avaliação e valor desejado","x":337,"y":-280,"width":160,"height":140,"color":"3"},
+		{"id":"d9dd200a14e367c8","type":"text","text":"Revisar cadastro do imóvel","x":713,"y":-280,"width":120,"height":140,"color":"4"},
+		{"id":"a54d04590f13f9f0","type":"text","text":"Publicar imóvel no site da imobiliária","x":880,"y":-280,"width":120,"height":140,"color":"4"},
+		{"id":"e7602374638df43d","type":"file","file":"2. Plano de Negócios/5. Elementos Referenciados/Unidade Organizacional/Imobiliária - Matriz.md","x":-60,"y":180,"width":400,"height":100,"color":"6"},
+		{"id":"838be6a00092b4b6","type":"file","file":"2. Plano de Negócios/3. Influenciadores/3.2 Primários Externos/Proprietário de Imóvel.md","x":-60,"y":-680,"width":400,"height":80,"color":"1"}
+	],
+	"edges":[
+		{"id":"3b9c40ab0dfcca50","fromNode":"838be6a00092b4b6","fromSide":"left","toNode":"ac758b62fc791321","toSide":"top"},
+		{"id":"f0f8c3051fe230f2","fromNode":"ac758b62fc791321","fromSide":"bottom","toNode":"e7602374638df43d","toSide":"left"},
+		{"id":"518a175bceb9b737","fromNode":"e7602374638df43d","fromSide":"left","toNode":"75f6b22e3ec6af96","toSide":"bottom"},
+		{"id":"16461f525a8910f0","fromNode":"75f6b22e3ec6af96","fromSide":"top","toNode":"838be6a00092b4b6","toSide":"left"},
+		{"id":"28b12ed84f2db03d","fromNode":"91b30780dd3a2c0b","fromSide":"bottom","toNode":"e7602374638df43d","toSide":"left"},
+		{"id":"f7d6a015bfbbecda","fromNode":"838be6a00092b4b6","fromSide":"left","toNode":"91b30780dd3a2c0b","toSide":"top"},
+		{"id":"702aa2b85d02b5a7","fromNode":"e7602374638df43d","fromSide":"top","toNode":"f97be1a21910e32e","toSide":"bottom"},
+		{"id":"4df0022280ba8e7b","fromNode":"f97be1a21910e32e","fromSide":"top","toNode":"838be6a00092b4b6","toSide":"bottom","label":"Imóvel \ncaracterizado"},
+		{"id":"b214a05845494ad3","fromNode":"e7602374638df43d","fromSide":"top","toNode":"9b4df55442ef18aa","toSide":"bottom"},
+		{"id":"3708aa1bbbd90bc5","fromNode":"9b4df55442ef18aa","fromSide":"top","toNode":"838be6a00092b4b6","toSide":"bottom","label":"Imóvel\navaliado"},
+		{"id":"67495c155a8f0531","fromNode":"838be6a00092b4b6","fromSide":"bottom","toNode":"6c378cbf5c35928f","toSide":"top"},
+		{"id":"04aa85f4fe88d0e4","fromNode":"6c378cbf5c35928f","fromSide":"bottom","toNode":"e7602374638df43d","toSide":"top","label":"Valor do imóvel aceito \npelo proprietário"},
+		{"id":"892a379ea6767932","fromNode":"e7602374638df43d","fromSide":"right","toNode":"68d2c8ab9a626277","toSide":"bottom"},
+		{"id":"c8a44089de3f137c","fromNode":"68d2c8ab9a626277","fromSide":"top","toNode":"838be6a00092b4b6","toSide":"right"},
+		{"id":"4ba0beaaf0a0f9d5","fromNode":"838be6a00092b4b6","fromSide":"right","toNode":"d9dd200a14e367c8","toSide":"top"},
+		{"id":"a48a10f00177a07e","fromNode":"d9dd200a14e367c8","fromSide":"bottom","toNode":"e7602374638df43d","toSide":"right","label":"Cadastro\nrevisado"},
+		{"id":"df3e0bc7924aa1cd","fromNode":"e7602374638df43d","fromSide":"right","toNode":"a54d04590f13f9f0","toSide":"bottom"},
+		{"id":"ead1f4ff82107857","fromNode":"a54d04590f13f9f0","fromSide":"top","toNode":"838be6a00092b4b6","toSide":"right","label":"Imóvel\npublicado"}
+	]
+}

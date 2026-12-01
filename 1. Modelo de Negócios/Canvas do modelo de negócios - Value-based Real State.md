@@ -1,0 +1,1 @@
+![[Canvas do modelo de negócios - Value-based Real State.png]]

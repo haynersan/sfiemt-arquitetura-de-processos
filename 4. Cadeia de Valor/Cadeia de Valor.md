@@ -1,0 +1,1 @@
+![[Cadeia de Valor.png]]

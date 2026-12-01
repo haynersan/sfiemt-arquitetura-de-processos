@@ -1,0 +1,1 @@
+é o proprietário do imóvel 

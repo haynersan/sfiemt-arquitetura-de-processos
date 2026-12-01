@@ -1,0 +1,9 @@
+{
+  "accentColor": "",
+  "cssTheme": "Dracula Gemini",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "pdf-full"
+  ],
+  "showRibbon": true
+}

@@ -1,0 +1,16 @@
+/* Ajuste de altura/largura para PDFs incorporados
+   Use com: cssclass: full-pdf no frontmatter da nota */
+:root { --pdf-embed-height: 100vh; }
+
+.full-pdf .internal-embed.is-pdf,
+.full-pdf .pdf-embed {
+  width: 100%;
+  height: var(--pdf-embed-height);
+  margin: 0;
+  padding: 0;
+}
+
+/* Garante que o conteúdo interno do visualizador ocupe toda a altura */
+.full-pdf .pdf-embed * {
+  max-height: none;
+}
