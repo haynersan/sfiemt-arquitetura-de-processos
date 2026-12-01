@@ -5,12 +5,12 @@
   "emoji-shortcodes",
   "url-into-selection",
   "templater-obsidian",
-  "obsidian-git",
   "dataview",
   "bpmn-plugin",
   "obsidian-excalidraw-plugin",
   "obsidian-icon-folder",
   "obsidian-minimal-settings",
   "highlightr-plugin",
-  "advanced-canvas"
+  "advanced-canvas",
+  "obsidian-git"
 ]
