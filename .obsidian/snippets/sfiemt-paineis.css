@@ -1,0 +1,47 @@
+/*
+  Painéis da Wiki de Processos (mesmas cores do site publicado).
+  Ative em: Configurações → Aparência → Trechos de CSS → "sfiemt-paineis".
+
+  Uso na nota:
+    > [!info] Título        (azul)
+    > [!nota] Título        (roxo)
+    > [!sucesso] Título     (verde)
+    > [!aviso] Título       (amarelo)
+    > [!erro] Título        (vermelho)
+    > [!cartoes]            (lista de links que vira grade de cartões no site)
+*/
+
+.callout[data-callout="info"],
+.callout[data-callout="informacao"] {
+  --callout-color: 12, 102, 228;
+  --callout-icon: lucide-info;
+}
+
+.callout[data-callout="nota"],
+.callout[data-callout="observacao"] {
+  --callout-color: 110, 93, 198;
+  --callout-icon: lucide-pencil;
+}
+
+.callout[data-callout="sucesso"],
+.callout[data-callout="dica"] {
+  --callout-color: 31, 132, 90;
+  --callout-icon: lucide-check;
+}
+
+.callout[data-callout="aviso"],
+.callout[data-callout="atencao"] {
+  --callout-color: 179, 134, 0;
+  --callout-icon: lucide-alert-triangle;
+}
+
+.callout[data-callout="erro"],
+.callout[data-callout="risco"] {
+  --callout-color: 201, 55, 44;
+  --callout-icon: lucide-x-circle;
+}
+
+.callout[data-callout="cartoes"] {
+  --callout-color: 98, 111, 134;
+  --callout-icon: lucide-layout-grid;
+}
