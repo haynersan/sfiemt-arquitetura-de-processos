@@ -1,9 +1,3 @@
-teste
-
-novo teste
-
-GIT HUB
-
 ## Bem-vindo(a) à Wiki Lys 
 ### A Wiki Corporativa da Estratégia 🚀
 
