@@ -1,0 +1,2 @@
+
+![[valor_simplcidade.PNG]]

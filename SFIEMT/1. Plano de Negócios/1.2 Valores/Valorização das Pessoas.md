@@ -1,0 +1,2 @@
+
+![[valorizacao_pessoas.PNG]]

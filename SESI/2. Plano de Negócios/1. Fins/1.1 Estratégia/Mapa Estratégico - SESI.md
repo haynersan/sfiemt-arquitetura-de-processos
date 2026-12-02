@@ -1,0 +1,3 @@
+
+![[sesi-mapa-estrategico.png]]
+
