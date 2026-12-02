@@ -1,1 +1,0 @@
-Um interessado com nome, e-mail ou telefone e uma intenção de compra ou locação de imóvel

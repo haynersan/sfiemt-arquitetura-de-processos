@@ -1,1 +1,0 @@
-Imóvel cujo valor de referência para venda ou locação foi determinado e registrado com base na análise de suas características, condições e referências de mercado, apoiando a definição do preço de comercialização.

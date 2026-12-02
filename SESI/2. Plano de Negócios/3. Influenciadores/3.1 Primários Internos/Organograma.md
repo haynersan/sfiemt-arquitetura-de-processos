@@ -1,1 +1,0 @@
-![[Organograma.png]]

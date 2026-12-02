@@ -1,1 +1,0 @@
-O cliente é o futuro locatário do imóvel.

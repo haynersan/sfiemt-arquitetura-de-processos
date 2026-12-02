@@ -1,1 +1,0 @@
-![[Funil de Vendas e Locações.png]]

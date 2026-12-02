@@ -1,1 +1,0 @@
-Pessoa física ou jurídica que adquire um imóvel mediante uma operação de compra e venda.

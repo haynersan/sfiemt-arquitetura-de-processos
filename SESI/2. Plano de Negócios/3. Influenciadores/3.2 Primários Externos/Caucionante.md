@@ -1,1 +1,0 @@
-**Caucionante** é a **pessoa que presta uma caução**, ou seja, **quem oferece uma garantia** (em dinheiro, bens ou fiança) para assegurar o cumprimento de uma obrigação contratual.

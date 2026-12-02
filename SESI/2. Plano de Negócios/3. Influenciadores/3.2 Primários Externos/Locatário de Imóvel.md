@@ -1,1 +1,0 @@
-Pessoa física  ou jurídica que recebe o direito de usar um imóvel mediante pagamento de aluguel ao locador, conforme as condições estabelecidas no contrato de locação.
